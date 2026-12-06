@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atef Reda | Graphic designer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&amp;family=Syne:wght@600;800&amp;display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#F3F1F8;--surface:#FFFFFF;--text:#16121F;--muted:#625C73;--brand:#5B3DF5;--pink:#FF7AA8;--line:#DAD5E6;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#100D18;--surface:#1A1626;--text:#F1EEFA;--muted:#A39CB8;--brand:#7B61FF;--line:#2E2842;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#100D18;--surface:#1A1626;--text:#F1EEFA;--muted:#A39CB8;--brand:#7B61FF;--line:#2E2842;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Manrope",system-ui,Arial,sans-serif;font-size:17px;line-height:1.7}
+h1,h2,h3{font-family:"Syne","Manrope",system-ui,sans-serif;margin:0;line-height:1}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-block;background:var(--brand);color:#fff;font:inherit;font-weight:700;padding:13px 30px;border-radius:999px;text-decoration:none;border:2px solid var(--brand);cursor:pointer;transition:transform .2s ease}
+.btn:hover{transform:scale(1.05)}
+.btn.alt{background:transparent;color:inherit;border-color:currentColor}
+
+.hero{position:relative;overflow:hidden;padding:24px 0 72px}
+nav{display:flex;justify-content:space-between;align-items:center;font-weight:500;position:relative;z-index:2}
+nav b{font-family:"Syne",sans-serif;font-size:22px}
+nav a{text-decoration:none;margin-inline-start:24px}
+.hg{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:center;margin-top:48px;position:relative;z-index:2}
+.role{margin:0 0 18px;color:var(--muted);font-weight:500}
+.hero h1{font-size:clamp(54px,11vw,152px);font-weight:800;letter-spacing:-.035em;line-height:.95}
+.ch{display:inline-block;animation:rise .8s cubic-bezier(.2,.8,.2,1) backwards}
+.lead{max-width:36ch;font-size:20px;margin:26px 0 30px;animation:rise .8s .7s backwards}
+.hero .btn{animation:rise .8s .85s backwards}
+.portrait{position:relative;aspect-ratio:4/5;width:min(360px,100%);justify-self:center;border-radius:999px 999px 28px 28px;overflow:hidden;background:linear-gradient(145deg,var(--brand),var(--pink));animation:rise 1s .3s backwards}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.portrait .ini{position:absolute;inset:0;display:grid;place-items:center;font-family:"Syne",sans-serif;font-size:96px;font-weight:800;color:#fff}
+.b1,.b2,.b3{position:absolute;pointer-events:none}
+.b1{width:300px;height:300px;border-radius:50%;background:var(--pink);opacity:.9;inset-inline-end:-60px;top:-70px;animation:float 9s ease-in-out infinite}
+.b2{width:180px;height:180px;border:20px solid var(--brand);border-radius:50%;inset-inline-start:-50px;bottom:40px;animation:float 11s -3s ease-in-out infinite}
+.b3{width:90px;height:90px;background:var(--text);opacity:.9;inset-inline-start:46%;bottom:30px;transform:rotate(45deg);animation:spin 18s linear infinite}
+
+.marq{overflow:hidden;border-block:1px solid var(--line);padding:16px 0;background:var(--surface)}
+.track{display:flex;align-items:center;width:max-content;animation:mq 34s linear infinite}
+.track span{font-family:"Syne",sans-serif;font-weight:600;font-size:28px;margin-inline-end:44px;white-space:nowrap}
+.track i{width:12px;height:12px;border-radius:50%;background:var(--pink);margin-inline-end:44px;flex:none}
+
+.grp{padding:84px 0 8px}
+.grp>h2{font-size:clamp(38px,6.5vw,80px);font-weight:800;letter-spacing:-.03em}
+.grp>p{color:var(--muted);margin:12px 0 28px;max-width:50ch}
+.sub{font-size:26px;font-weight:600;margin:40px 0 16px;padding-inline-start:14px;border-inline-start:5px solid var(--brand)}
+.grid{columns:3 260px;column-gap:16px}
+.work{break-inside:avoid;margin:0 0 16px;border-radius:16px;overflow:hidden;background:var(--surface);border:1px solid var(--line);transition:opacity .8s ease var(--d,0s),transform .8s ease var(--d,0s)}
+.work.pre{opacity:0;transform:translateY(36px)}
+.work img,.work video{width:100%;display:block;transition:transform .6s ease;cursor:zoom-in}
+.work:hover img{transform:scale(1.04)}
+.work video{cursor:auto}
+.work figcaption{padding:10px 14px;font-size:15px;color:var(--muted)}
+.ph{aspect-ratio:var(--ar,1);background:linear-gradient(135deg,var(--a),var(--b));border:0}
+.add{width:100%;aspect-ratio:1;margin:0 0 16px;display:grid;place-items:center;text-align:center;padding:12px;font:inherit;color:var(--text);background:transparent;border:2px dashed var(--line);border-radius:16px;cursor:pointer;break-inside:avoid}
+
+.about{padding:96px 0 40px}
+.ab{display:grid;grid-template-columns:1fr 1.4fr;gap:40px}
+.ab h2{font-size:clamp(38px,6vw,72px);font-weight:800}
+.ab p{margin:0;max-width:52ch;font-size:20px}
+.contact{background:var(--text);color:var(--bg);padding:84px 0;margin-top:56px}
+.contact h2{font-size:clamp(40px,8vw,104px);font-weight:800;letter-spacing:-.03em;max-width:12ch}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+footer{padding:24px 0;text-align:center;color:var(--muted);font-size:15px}
+
+#editor{position:fixed;inset-inline-start:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;background:var(--text);color:var(--bg);border-radius:16px;padding:14px;width:min(330px,calc(100vw - 32px));font-size:15px;box-shadow:0 10px 30px rgba(0,0,0,.35);max-height:80vh;overflow:auto}
+#editor b{display:block;margin-bottom:8px}
+#editor summary{cursor:pointer;margin:6px 0}
+#editor input,#editor textarea{width:100%;font:inherit;font-size:14px;margin:4px 0;padding:6px 10px;border-radius:8px;border:0;background:var(--bg);color:var(--text)}
+#editor .r{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+#editor button{font:inherit;font-size:14px;border-radius:999px;border:1px solid currentColor;background:transparent;color:inherit;padding:6px 14px;cursor:pointer}
+#editor .pub{background:var(--pink);border-color:var(--pink);color:#16121F;font-weight:700}
+#msg{font-size:13px;margin-top:8px;opacity:.85}
+.ed{display:flex;gap:6px;padding:8px}
+.ed input{flex:1;min-width:0;font:inherit;font-size:14px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text)}
+.ed button{border:0;background:#C62828;color:#fff;border-radius:8px;cursor:pointer;padding:0 10px;font:inherit;font-size:13px}
+dialog{border:0;padding:0;background:transparent;max-width:92vw}
+dialog::backdrop{background:rgba(0,0,0,.85)}
+dialog img{max-width:92vw;max-height:88vh;border-radius:12px;display:block}
+
+@keyframes rise{from{opacity:0;transform:translateY(46px)}to{opacity:1;transform:none}}
+@keyframes float{50%{transform:translateY(-22px) rotate(8deg)}}
+@keyframes spin{to{transform:rotate(405deg)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (max-width:820px){.hg,.ab{grid-template-columns:1fr}.portrait{width:min(260px,100%);order:-1}.b1{width:200px;height:200px}nav a{margin-inline-start:14px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.work.pre{opacity:1;transform:none}}
+</style>
+<style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style></head>
+<body>
+
+<header class="hero">
+  <i class="b1" aria-hidden="true"></i><i class="b2" aria-hidden="true"></i><i class="b3" aria-hidden="true"></i>
+  <div class="wrap">
+    <nav><b id="fn2">Atef Reda</b><div><a href="#branding">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+    <div class="hg">
+      <div>
+        <p class="role" id="role">Graphic designer</p>
+        <h1 id="hname" aria-label="Atef Reda"><span class="ch" aria-hidden="true" style="animation-delay: 0ms;">A</span><span class="ch" aria-hidden="true" style="animation-delay: 50ms;">t</span><span class="ch" aria-hidden="true" style="animation-delay: 100ms;">e</span><span class="ch" aria-hidden="true" style="animation-delay: 150ms;">f</span><span class="ch" aria-hidden="true" style="animation-delay: 200ms;">&nbsp;</span><span class="ch" aria-hidden="true" style="animation-delay: 250ms;">R</span><span class="ch" aria-hidden="true" style="animation-delay: 300ms;">e</span><span class="ch" aria-hidden="true" style="animation-delay: 350ms;">d</span><span class="ch" aria-hidden="true" style="animation-delay: 400ms;">a</span></h1>
+        <p class="lead">I design brand identities, social media campaigns and print work that stand out and get remembered.</p>
+        <a class="btn" href="#branding">See the work</a>
+      </div>
+      <div class="portrait" id="portrait"></div>
+    </div>
+  </div>
+</header>
+
+<div class="marq" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<main class="wrap" id="sections"></main>
+
+<section class="about" id="about">
+  <div class="wrap ab"><h2>About</h2><p id="bio">I’m a graphic designer working across branding, social media and print. I turn a brief into a clear visual identity and keep every post, flyer and logo consistent. Send me a message to talk about your project.</p></div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let’s work together</h2>
+    <div class="row"><a class="btn" id="wa" href="https://wa.me/01211624795">WhatsApp</a><a class="btn alt" id="em" href="mailto:atefreda98%40gmail%3Ecom">Email</a></div>
+  </div>
+</section>
+<footer>© 2026 <span id="fn">Atef Reda</span>. All rights reserved.</footer>
+
+<div id="editor" hidden="">
+  <b>Edit mode (only you see this)</b>
+  <details><summary>Profile and contact</summary>
+    <input id="pn" placeholder="Name" aria-label="Name">
+    <input id="pr" placeholder="Title" aria-label="Title">
+    <input id="pe" placeholder="Email" aria-label="Email">
+    <input id="pw" placeholder="WhatsApp number with country code" aria-label="WhatsApp">
+    <textarea id="pb" rows="4" placeholder="About you" aria-label="About you"></textarea>
+    <div class="r"><button id="photob" type="button">Upload my photo</button></div>
+  </details>
+  <div class="r"><button class="pub" id="pubb" type="button">Save &amp; publish</button></div>
+  <div id="msg" role="status"></div>
+</div>
+<input type="file" id="files" accept="image/*,video/*" multiple="" hidden="">
+<input type="file" id="pf" accept="image/*" hidden="">
+<dialog id="zoom"><img alt="Design work"></dialog>
+
+<script type="application/json" id="data">{"p":{"name":"Atef Reda","role":"Graphic designer","bio":"I’m a graphic designer working across branding, social media and print. I turn a brief into a clear visual identity and keep every post, flyer and logo consistent. Send me a message to talk about your project.","email":"atefreda98@gmail>com","wa":"01211624795","photo":""},"w":[{"id":"56b5be9","g":"branding","s":"","m":"i","u":"/_blob/ac276f9673b7a5463aab4ba3512a759b","t":""},{"id":"gikoxfu","g":"branding","s":"","m":"i","u":"/_blob/d0b3236ce26a9428acb30ed68738f745","t":""},{"id":"ceo3czf","g":"branding","s":"","m":"i","u":"/_blob/666680b148ec63fe09d1c33659f2093e","t":""},{"id":"ylytypk","g":"branding","s":"","m":"i","u":"/_blob/9ed02a652b124355ba1df2d77ce90d2a","t":""},{"id":"dhojxxb","g":"branding","s":"","m":"i","u":"/_blob/ddbd7fc79f821699a53b143674561ca9","t":""},{"id":"x81odd6","g":"branding","s":"","m":"i","u":"/_blob/d1253e3fcc3b2ee816f34360a1a393b1","t":""},{"id":"ozgk7y7","g":"branding","s":"","m":"i","u":"/_blob/b2d091e4afc4bec508afab5fec114da9","t":""},{"id":"nl6nwff","g":"branding","s":"","m":"i","u":"/_blob/04e8b53f452386f544204218ec3fe45c","t":""},{"id":"qyu1b3p","g":"branding","s":"","m":"i","u":"/_blob/358f3eeaf54976c725ab8e144cbd6e3c","t":""},{"id":"h7aok7l","g":"branding","s":"","m":"i","u":"/_blob/44e38866c8522396027e3cd52d327a60","t":""},{"id":"sg2pjj3","g":"branding","s":"","m":"i","u":"/_blob/16d10079d997b538bf93a132875d1b9e","t":""},{"id":"ryhaz66","g":"branding","s":"","m":"i","u":"/_blob/49ccfe41ee0ad2416296af41c84df561","t":""},{"id":"d54e5l0","g":"branding","s":"","m":"i","u":"/_blob/d0bb3e6089a0094623d5436ffe41ef47","t":""},{"id":"gps9ryt","g":"branding","s":"","m":"i","u":"/_blob/b9e31f7002d851392e99348875f5c0d4","t":""},{"id":"9bo6klw","g":"branding","s":"","m":"i","u":"/_blob/111eae112816c09855f01936e97af3da","t":""},{"id":"nbb3ju1","g":"social","s":"Medical","m":"i","u":"/_blob/a3df8142770e9f9eeabe9aa5dad37f84","t":""},{"id":"tadm2bx","g":"social","s":"Medical","m":"i","u":"/_blob/84681e79bd05177a339d8f57e72673f7","t":""},{"id":"qnjrl54","g":"social","s":"Medical","m":"i","u":"/_blob/c72952aaa0eaae908112357fdfc7d39e","t":""},{"id":"6b25klh","g":"social","s":"Medical","m":"i","u":"/_blob/25bdb468ca9088be4515904119bc90e0","t":""},{"id":"dhr2lon","g":"social","s":"Medical","m":"i","u":"/_blob/a75690a640eb4abc1b90dff1da64b7e5","t":""},{"id":"l6l9pj8","g":"social","s":"Medical","m":"i","u":"/_blob/efd07691150baec74fbb9545c510f102","t":""},{"id":"3boiz13","g":"social","s":"Medical","m":"i","u":"/_blob/e39e7d628900b94a53f8b383a5d91a63","t":""},{"id":"leji3jp","g":"social","s":"Medical","m":"i","u":"/_blob/e22a9083bd7cf648d78f23a7e55d776d","t":""},{"id":"nojdwb2","g":"social","s":"Medical","m":"i","u":"/_blob/e96dd77360d080c695ea3087f92f96a2","t":""},{"id":"xcl41li","g":"social","s":"Medical","m":"i","u":"/_blob/50564ae80cb7307a4c72856fd423c96a","t":""},{"id":"ff7lt5w","g":"social","s":"Medical","m":"i","u":"/_blob/fffbee91c9f573399d8d657c376aeac2","t":""},{"id":"1ko1jxg","g":"social","s":"Medical","m":"i","u":"/_blob/48cd300f850c65b1221fabe0e2a05156","t":""},{"id":"igady6v","g":"social","s":"Medical","m":"i","u":"/_blob/1c8919d243d305d6758c5faa8e1bd86e","t":""},{"id":"tk7zqbv","g":"social","s":"Medical","m":"i","u":"/_blob/72375398de6e4b7fa9a82072a39739d5","t":""},{"id":"im51p91","g":"social","s":"Medical","m":"i","u":"/_blob/57ef8329fb6d62f831dc76a0c0e382b3","t":""},{"id":"ccba4yk","g":"social","s":"Medical","m":"i","u":"/_blob/be3d5abb5448f3ccf85e2f5152617ae2","t":""},{"id":"0ng34qk","g":"social","s":"Medical","m":"i","u":"/_blob/fd998ba1a4753cb9e3c8fef1c6dd8794","t":""},{"id":"b9b4vix","g":"social","s":"Fashion","m":"i","u":"/_blob/340287f99610c46ece8f96c4fd78df8b","t":""},{"id":"i1c5s5b","g":"social","s":"Fashion","m":"i","u":"/_blob/060d010920ef55dd55eed0912b4871ba","t":""},{"id":"2gpgljf","g":"social","s":"Fashion","m":"i","u":"/_blob/52b958cb51931274e9da1b7850d1dd82","t":""},{"id":"78bhgjy","g":"social","s":"Fashion","m":"i","u":"/_blob/cfdb8ce3786acfd9599a365f93240826","t":""},{"id":"wjdrtlz","g":"social","s":"Fashion","m":"i","u":"/_blob/46b66df5d509c93b330da2822b5ad107","t":""},{"id":"x930oc6","g":"social","s":"Fashion","m":"i","u":"/_blob/7d838ce8a57d0fe3f2abe14c5f6a9a4b","t":""},{"id":"wp2sqqt","g":"social","s":"Fashion","m":"i","u":"/_blob/a861d8eaac96ea089ac85364b3f04682","t":""},{"id":"jged59o","g":"social","s":"Fashion","m":"i","u":"/_blob/a17c3e8495872da647d31bd4faccd465","t":""},{"id":"i93twzc","g":"social","s":"Fashion","m":"i","u":"/_blob/9e7c6f345760e0939ac18ed55cb875ab","t":""},{"id":"3us0zny","g":"social","s":"Fashion","m":"i","u":"/_blob/70f499600780227c5de64baf1851d170","t":""},{"id":"jpdfq4w","g":"social","s":"Fashion","m":"i","u":"/_blob/f5df1aabc97606a37e4765c790fa9834","t":""},{"id":"404gr6n","g":"social","s":"Fashion","m":"i","u":"/_blob/167502384c1b113dea92319473dab17b","t":""},{"id":"gbzkiom","g":"social","s":"Fashion","m":"i","u":"/_blob/d4ff65da6af6cb3207d46862dc8cc2ed","t":""},{"id":"vwoh5bp","g":"social","s":"Fashion","m":"i","u":"/_blob/c28fc1e763ade69078c60f4a3013c275","t":""},{"id":"5d83gl0","g":"social","s":"Fashion","m":"i","u":"/_blob/77e806eb629b7ce6d8fed8e67b28c710","t":""},{"id":"pcty3xt","g":"social","s":"Fashion","m":"i","u":"/_blob/ae5be5158aee970916bb1b866d4e4f1c","t":""},{"id":"eam4jfr","g":"social","s":"Fashion","m":"i","u":"/_blob/6474cd232e4584581d496a57f69b4069","t":""},{"id":"nq8u4cw","g":"social","s":"Fashion","m":"i","u":"/_blob/a6a02cad33e058e0f7dedead86312156","t":""},{"id":"t8inzly","g":"social","s":"Fashion","m":"i","u":"/_blob/a5c59573bccb66fc8bc58f1da491330c","t":""},{"id":"f3bxgct","g":"social","s":"Fashion","m":"i","u":"/_blob/94df8ae3f6a1e644ee25f69aa972d9e4","t":""},{"id":"2vhv8zp","g":"social","s":"Fashion","m":"i","u":"/_blob/854a2c938f8a4a8192b6ddd0d151bfb8","t":""},{"id":"eew4mgt","g":"social","s":"Campaigns","m":"i","u":"/_blob/33c50006dbd6d8281780c815b9f248cc","t":""},{"id":"fi91d8p","g":"social","s":"Fashion","m":"i","u":"/_blob/866d0f8674e296a851f8bd206114f7d1","t":""},{"id":"6tvqk13","g":"social","s":"Fashion","m":"i","u":"/_blob/c5ecb899a78d0b345aef36bdd5d36842","t":""},{"id":"h5xa5bo","g":"social","s":"Fashion","m":"i","u":"/_blob/a91f3509c845ce0f8414ae96a176634c","t":""},{"id":"mmty4ov","g":"social","s":"Campaigns","m":"i","u":"/_blob/cbb399abbb4e7669324ebbdcd52a5f3d","t":""},{"id":"lzdi7ln","g":"social","s":"Campaigns","m":"i","u":"/_blob/0d43a56334f700f91f1c91edae149197","t":""},{"id":"w5hjz6q","g":"social","s":"Fashion","m":"i","u":"/_blob/e49c958418de84d7d1e81babe12fe50b","t":""},{"id":"h8725p9","g":"social","s":"Fashion","m":"i","u":"/_blob/0af6cdae6ecc6036f436188b778f766c","t":""},{"id":"absxtf6","g":"social","s":"Campaigns","m":"i","u":"/_blob/29e4e203a4d25e79051c9c9407c81ba2","t":""},{"id":"t26uzey","g":"social","s":"Fashion","m":"i","u":"/_blob/274f2b7e336a84392ff9b5314385e574","t":""},{"id":"p4lwsz7","g":"social","s":"Fashion","m":"i","u":"/_blob/377c6b56be486b0e89cc395ee37a15c4","t":""},{"id":"ks7p9ck","g":"social","s":"Campaigns","m":"i","u":"/_blob/90317220b089851bf1486b3980b9c8be","t":""},{"id":"xtf5aqs","g":"social","s":"Campaigns","m":"i","u":"/_blob/13470057abdb4cb69557a52a8b671449","t":""},{"id":"hemgqqu","g":"social","s":"Campaigns","m":"i","u":"/_blob/f75cd57786599f9e8dbf8e63b96b8421","t":""},{"id":"rujnv4c","g":"social","s":"Fashion","m":"i","u":"/_blob/89b0aa248ea811aaedb59a0223bb07c9","t":""},{"id":"ugt91u7","g":"social","s":"Campaigns","m":"i","u":"/_blob/e84797c8f3d6ca7642c6c01882f770f7","t":""},{"id":"56jweoy","g":"social","s":"Fashion","m":"i","u":"/_blob/cacc3835c95dbd5d36353eab65c65e8f","t":""},{"id":"91imo69","g":"social","s":"Fashion","m":"i","u":"/_blob/6b908cc9f595685501379fe806e92776","t":""},{"id":"igtio2a","g":"social","s":"Fashion","m":"i","u":"/_blob/41333425f3acd894c1f2076420519ee6","t":""},{"id":"zynb4xo","g":"social","s":"Sakani Go app","m":"i","u":"/_blob/5ed4e0127c5feeb531eebce133630a7f","t":""},{"id":"31sg147","g":"social","s":"Campaigns","m":"i","u":"/_blob/38685f8f94f5c2a3e3d3c02dd0fe96f1","t":""},{"id":"ard63zg","g":"social","s":"Campaigns","m":"i","u":"/_blob/dc679a7295168b899197b5c3b67ef877","t":""},{"id":"z4os9oc","g":"social","s":"Fashion","m":"i","u":"/_blob/66789355c633a7c4e639ca5142233180","t":""},{"id":"zz0edak","g":"social","s":"Fashion","m":"i","u":"/_blob/67acc789e41cb40fca7b7b1a141e95b9","t":""},{"id":"agj0f49","g":"social","s":"Fashion","m":"i","u":"/_blob/88d9833863153b80ba33c8b55ceda742","t":""},{"id":"59b74ra","g":"social","s":"Sakani Go app","m":"i","u":"/_blob/d2378edf385cfc39b1b7efae2d824d0e","t":""},{"id":"xdknj3q","g":"social","s":"Campaigns","m":"i","u":"/_blob/0937baa84a074a9bf9ff055b8d19b7bc","t":""},{"id":"tzsg9dv","g":"social","s":"Campaigns","m":"i","u":"/_blob/e3912e216ace9678982d83cfb91d528a","t":""},{"id":"mhpvx05","g":"social","s":"Fashion","m":"i","u":"/_blob/867ed7826485a60dbded9a512298376f","t":""},{"id":"abb2zq6","g":"social","s":"Fashion","m":"i","u":"/_blob/6aecfae171633ec7d0fca9c104d4be33","t":""},{"id":"kwzhqfb","g":"social","s":"Sakani Go app","m":"i","u":"/_blob/fbb8427e7259f1c97261ecdb34d10463","t":""},{"id":"6s43vtc","g":"social","s":"Campaigns","m":"i","u":"/_blob/078d89f6a6423f485aaca4a7e2eeb25f","t":""},{"id":"049yu3g","g":"social","s":"Fashion","m":"i","u":"/_blob/a326ac3f184602ddd813d57e3a4d54d4","t":""},{"id":"jfips11","g":"social","s":"Sakani Go app","m":"i","u":"/_blob/8221e4c479369e8c9c6fdd28cb8b614c","t":""},{"id":"ky9j95y","g":"social","s":"Sakani Go app","m":"i","u":"/_blob/fa53dd58f35e2ec4f9b23bcc14323674","t":""},{"id":"o9p8l95","g":"social","s":"Sakani Go app","m":"i","u":"/_blob/95a8474d89bb905040e4b639bb27af88","t":""},{"id":"58g7n4l","g":"social","s":"Entertainment","m":"i","u":"/_blob/f595fdf225461af0980f8019ce3b69a6","t":""},{"id":"cm07o8m","g":"social","s":"Entertainment","m":"i","u":"/_blob/10d146fc5eb0755302b8e39776905640","t":""},{"id":"kmeb8cl","g":"social","s":"Entertainment","m":"i","u":"/_blob/dfbec98fe033942f0ca6b582964e9972","t":""},{"id":"w2fqo7q","g":"social","s":"Entertainment","m":"i","u":"/_blob/6d48f6fed839478cb29398140a13db2f","t":""},{"id":"kqsrptx","g":"social","s":"Entertainment","m":"i","u":"/_blob/2baa6e0db81c948190aef538ccbfeae4","t":""},{"id":"p0benhz","g":"social","s":"Entertainment","m":"i","u":"/_blob/1e77b7a8a05c8edd019883bff35f0f33","t":""},{"id":"m9lj3s5","g":"social","s":"Entertainment","m":"i","u":"/_blob/7557cbd5541c99b0722efaf8da030367","t":""},{"id":"yti96k9","g":"social","s":"Entertainment","m":"i","u":"/_blob/43384e1bfd7eccf63e0dbb3f47ce4d22","t":""},{"id":"f052v1h","g":"social","s":"Entertainment","m":"i","u":"/_blob/5c0605b3da1e62a7ccb44f09900d319d","t":""},{"id":"4mv1b80","g":"social","s":"Entertainment","m":"i","u":"/_blob/758dfc9fee91dfba8118e3da1d0e8ada","t":""},{"id":"bodf06n","g":"social","s":"Entertainment","m":"i","u":"/_blob/17a79383f475b3ba70fcfc8fabfcb3f8","t":""},{"id":"1otllkn","g":"social","s":"Entertainment","m":"i","u":"/_blob/fccbf85e0b1a47b92841fc8e5d0920f9","t":""},{"id":"0pl40iw","g":"social","s":"Entertainment","m":"i","u":"/_blob/4d5368145a8259af43605fa5ce038b33","t":""},{"id":"i4qam5d","g":"print","s":"","m":"i","u":"/_blob/8557cf54180bc7444c6ed0a423e74a1a","t":""},{"id":"ev6wigo","g":"print","s":"","m":"i","u":"/_blob/9dceca9c15307c494954f1cd8e917a3f","t":""},{"id":"kvc3sqa","g":"print","s":"","m":"i","u":"/_blob/037df9776f4a3b916543f2fa1203bf54","t":""},{"id":"yzix6wu","g":"print","s":"","m":"i","u":"/_blob/92cf93e0d5f60e55c2a1ad1765410665","t":""},{"id":"ndj0tx0","g":"print","s":"","m":"i","u":"/_blob/7ee8f8894993305803c0b4504db0c44d","t":""},{"id":"7w33clg","g":"print","s":"","m":"i","u":"/_blob/8d5cbf8cf26baf84fb46e6d650b0885f","t":""},{"id":"a6we2ao","g":"print","s":"","m":"i","u":"/_blob/16d7380bf6369ac37f488b05fb1ac4c9","t":""},{"id":"j3dpnlg","g":"social","s":"Entertainment","m":"i","u":"/_blob/8218caea01812e5b0e17bc065caa418a","t":""},{"id":"j4mkm7t","g":"print","s":"","m":"i","u":"/_blob/1b72ff9cac80b2cf7b907491b2b68ac1","t":""},{"id":"hcubrwk","g":"print","s":"","m":"i","u":"/_blob/077f65b9e57be25086375d2ec27ff898","t":""},{"id":"qb2l0sz","g":"social","s":"Entertainment","m":"i","u":"/_blob/3034584e1359e327fc90057b9b6d08c3","t":""},{"id":"mi1bof1","g":"type","s":"","m":"i","u":"/_blob/8739d85a0f92b6c5ba90f26d3ba7aa82","t":""},{"id":"l9uzrvq","g":"social","s":"Entertainment","m":"i","u":"/_blob/43875e8e06bd5919c5d6c6358aa16cc4","t":""},{"id":"3a9ofce","g":"type","s":"","m":"i","u":"/_blob/7488e1bf312954fd25226c701a193275","t":""},{"id":"ywtnmmd","g":"type","s":"","m":"i","u":"/_blob/59550043b2fd3b99a1880ae4ca3a783b","t":""},{"id":"4qwy3yo","g":"retouch","s":"","m":"i","u":"/_blob/e0c5f49614fc9cb9d5e6895093aa640f","t":""},{"id":"p107tpp","g":"retouch","s":"","m":"i","u":"/_blob/525d8e9a878ebe8e6ec179494542c509","t":""},{"id":"xpw4bqd","g":"retouch","s":"","m":"i","u":"/_blob/5241f600bd5928a7218a294386d6c410","t":""},{"id":"8jd4ypa","g":"retouch","s":"","m":"i","u":"/_blob/97c34e6fcb52e6acbe038d9b86c821d0","t":""},{"id":"1sjl08y","g":"motion","s":"","m":"v","u":"/_blob/a1c1e371fa3680bb7e4ab3b3a32d0433","t":""},{"id":"5y0pt8e","g":"motion","s":"","m":"i","u":"/_blob/56d641d46331dff3fce3c2164313b66a","t":""},{"id":"o5c3k1u","g":"motion","s":"","m":"v","u":"/_blob/078ac5c05c4165be3505e8cd5277e5c2","t":""},{"id":"n7240yz","g":"social","s":"Retail offers","m":"i","u":"/_blob/315749f77a5fad8d9c1ad0689466f8cd","t":""},{"id":"lqvhvfe","g":"social","s":"Retail offers","m":"i","u":"/_blob/13424e4ed63a819f7d8fa44c907a8f23","t":""},{"id":"z6josa8","g":"social","s":"Retail offers","m":"i","u":"/_blob/dcab324982fc95b8eea3bcf775c85218","t":""}]}</script>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+  var G=[
+    {k:"branding",t:"Branding",d:"Logos and identity systems built to last."},
+    {k:"social",t:"Social media",d:"Posts and campaigns for brands across different industries.",s:["Medical","Fashion","Campaigns","Retail offers","Entertainment","Sakani Go app"]},
+    {k:"print",t:"Print",d:"Flyers, roll-ups, cards and price lists."},
+    {k:"type",t:"Typography",d:"Lettering and custom font work."},
+    {k:"retouch",t:"Retouching",d:"Photo compositing, with before and after."},
+    {k:"motion",t:"Motion",d:"Short explainer videos."}
+  ];
+  var PH=[["#5B3DF5","#FF7AA8",1],["#16121F","#5B3DF5",1.3],["#FFD1E1","#C9BDFF",.8]];
+  var D=JSON.parse($("data").textContent),P=D.p,W=D.w,edit=false,api=null,pend=null;
+  var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove("pre");io.unobserve(e.target)}})},{threshold:.12}):null;
+  function say(t){$("msg").textContent=t}
+  function mark(){say("Unsaved changes. Press Save & publish.")}
+  function uid(){return Math.random().toString(36).slice(2,9)}
+  function rv(e){if(e.classList.contains("pre"))io.observe(e)}
+  var zoomEl=$("zoom");
+  zoomEl.addEventListener("click",function(){zoomEl.close()});
+  function zoom(src,alt){var i=zoomEl.querySelector("img");i.src=src;i.alt=alt;zoomEl.showModal()}
+
+  function applyP(){
+    var h=$("hname");h.textContent="";h.setAttribute("aria-label",P.name);
+    Array.from(P.name).forEach(function(c,i){var s=el("span","ch",c===" "?"\u00a0":c);s.style.animationDelay=(i*50)+"ms";s.setAttribute("aria-hidden","true");h.appendChild(s)});
+    $("role").textContent=P.role;$("bio").textContent=P.bio;$("fn").textContent=P.name;$("fn2").textContent=P.name;
+    document.title=P.name+" | "+P.role;
+    var pt=$("portrait");pt.textContent="";
+    if(P.photo){var im=el("img");im.src=P.photo;im.alt=P.name;pt.appendChild(im)}
+    else pt.appendChild(el("span","ini",P.name.split(" ").map(function(x){return x.charAt(0)}).join("").slice(0,2)));
+    var d=(P.wa||"").replace(/\D/g,"");$("wa").hidden=!d;if(d)$("wa").href="https://wa.me/"+d;
+    $("em").hidden=!P.email;if(P.email)$("em").href="mailto:"+encodeURIComponent(P.email);
+  }
+
+  function card(w){
+    var a=el("figure","work"+(io&&!edit?" pre":""));
+    if(w.m==="v"){var v=el("video");v.src=w.u;v.controls=true;v.muted=true;v.playsInline=true;v.preload="metadata";a.appendChild(v)}
+    else{var im=el("img");im.src=w.u;im.alt=w.t||"Design work";im.loading="lazy";im.addEventListener("click",function(){zoom(w.u,im.alt)});a.appendChild(im)}
+    if(edit){
+      var d=el("div","ed"),inp=el("input");inp.value=w.t||"";inp.placeholder="Caption (optional)";inp.setAttribute("aria-label","Caption");
+      inp.addEventListener("input",function(){w.t=inp.value;mark()});
+      var x=el("button",0,"Delete");x.type="button";x.addEventListener("click",function(){W=W.filter(function(k){return k.id!==w.id});mark();render()});
+      d.appendChild(inp);d.appendChild(x);a.appendChild(d);
+    }else if(w.t)a.appendChild(el("figcaption",0,w.t));
+    return a;
+  }
+  function block(g,sb){
+    var b=el("div","blk");if(sb)b.appendChild(el("h3","sub",sb));
+    var gr=el("div","grid"),items=W.filter(function(w){return w.g===g.k&&(w.s||"")===(sb||"")});
+    items.forEach(function(w,i){var c=card(w);c.style.setProperty("--d",(i%3*.08)+"s");gr.appendChild(c);rv(c)});
+    if(!items.length)PH.forEach(function(p,i){var d=el("div","work ph"+(io&&!edit?" pre":""));d.setAttribute("aria-hidden","true");d.style.cssText="--a:"+p[0]+";--b:"+p[1]+";--ar:"+p[2]+";--d:"+(i*.1)+"s";gr.appendChild(d);rv(d)});
+    if(edit){var ad=el("button","add","+ Add images or videos");ad.type="button";ad.addEventListener("click",function(){pend={g:g.k,s:sb||""};$("files").click()});gr.appendChild(ad)}
+    b.appendChild(gr);return b;
+  }
+  function render(){
+    var box=$("sections");box.textContent="";
+    G.forEach(function(g){
+      var s=el("section","grp");s.id=g.k;s.appendChild(el("h2",0,g.t));s.appendChild(el("p",0,g.d));
+      (g.s||[null]).forEach(function(sb){s.appendChild(block(g,sb))});
+      box.appendChild(s);
+    });
+  }
+  var tr=$("track");
+  for(var r=0;r<2;r++)G.forEach(function(g){tr.appendChild(el("span",0,g.t));tr.appendChild(el("i"))});
+
+  async function upload(list,tgt){
+    var ok=0;
+    for(var i=0;i<list.length;i++){
+      say("Uploading "+(i+1)+" of "+list.length+"...");
+      try{
+        var f=list[i],res=await api.as.upload(f);
+        W.push({id:uid(),g:tgt.g,s:tgt.s,m:f.type.indexOf("video")===0?"v":"i",u:"/_blob/"+res.id,t:""});ok++;
+      }catch(e){say("Could not upload "+list[i].name+". Files must be under 20 MB.")}
+    }
+    if(ok){render();mark()}
+  }
+  async function save(){
+    say("Publishing...");
+    try{
+      var c=document.documentElement.cloneNode(true);
+      ["#sections","#track","#portrait"].forEach(function(q){c.querySelector(q).textContent=""});
+      c.querySelector("#editor").hidden=true;c.querySelector("#msg").textContent="";
+      var z=c.querySelector("#zoom");z.removeAttribute("open");z.querySelector("img").removeAttribute("src");
+      c.querySelector("#data").textContent=JSON.stringify({p:P,w:W}).replace(/</g,"\\u003c");
+      await api.ar.publish("<!DOCTYPE html>\n"+c.outerHTML);
+    }catch(e){say(e&&e.code==="conflict"?"A newer version exists. Refresh and try again.":"Could not publish. Try again.")}
+  }
+
+  applyP();render();
+  (async function(){
+    if(!window.claude||!claude.use)return;
+    try{
+      var u=await claude.use("user"),as=await claude.use("assets"),ar=await claude.use("artifact");
+      if(!u||!as||!ar)return;
+      if(!((await u.isOwner())||(await u.canEdit())))return;
+      api={as:as,ar:ar};edit=true;$("editor").hidden=false;
+      [["pn","name"],["pr","role"],["pe","email"],["pw","wa"],["pb","bio"]].forEach(function(m){
+        var i=$(m[0]);i.value=P[m[1]]||"";
+        i.addEventListener("input",function(){P[m[1]]=i.value;applyP();mark()});
+      });
+      var f=$("files");
+      f.addEventListener("change",function(){var l=Array.prototype.slice.call(f.files),t=pend;f.value="";if(l.length&&t)upload(l,t)});
+      $("photob").addEventListener("click",function(){$("pf").click()});
+      $("pf").addEventListener("change",async function(){
+        var p=$("pf").files[0];$("pf").value="";if(!p)return;
+        try{say("Uploading photo...");var res=await as.upload(p);P.photo="/_blob/"+res.id;applyP();mark()}catch(e){say("Could not upload the photo.")}
+      });
+      $("pubb").addEventListener("click",save);
+      render();
+    }catch(e){}
+  })();
+})();
+</script>
+
+
+</body></html>
